@@ -16,8 +16,14 @@ Box の各機能を使用するための権限
   - `box.stick.menu` - 右クリックでメニューを開く権限
   - `box.stick.block` - ブロック消費時に補充する権限
   - `box.stick.food` - アイテム消費後に補充する権限
-  - `box.stick.tool` -  ツールを壊した時に補充する権限
-  - `box.stick.potion` - ポーションを補充する権限
+  - `box.stick.tool` - ツールを壊した時に補充する権限
+  - `box.stick.arrow` - 弓で矢を発射したときに補充する権限
+  - `box.stick.egg` - 卵を投げた後に補充する権限
+  - `box.stick.enderpearl` - エンダーパールを投げた後に補充する権限
+  - `box.stick.firework` - 花火を発射した時に補充する権限
+  - `box.stick.snowball` - 雪玉を投げた後に補充する権限
+  - `box.stick.expbottle` - 経験値瓶を投げた後に補充する権限
+  - `box.stick.potion` - ポーションを投げた後に補充する権限
 
 ## 管理者向け権限 (`box.admin`)
 
