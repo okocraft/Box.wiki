@@ -8,14 +8,14 @@ Welcome to the Box wiki!
 
 ## 利用者向けページ
 
-- [コマンド](Box-Commands.md)
-- [メニュー](Menu.md)
-- [自動収納](Auto-Store.md)
-- [Box Stick](Box-Stick.md)
+- [[コマンド|Box-Commands]]
+- [[メニュー|Menu]]
+- [[自動収納|Auto-Store]]
+- [[Box Stick|Box-Stick]]
 
 ## 管理者向けページ
 
 - 導入方法 - Coming soon
-- [コマンド](Box-Admin-Commands.md)
-- [権限](Permissions.md)
-- [カテゴリー](Categories.md)
+- [[管理者コマンド|Box-Admin-Commands]]
+- [[権限|Permissions]]
+- [[カテゴリー|Categories]]
