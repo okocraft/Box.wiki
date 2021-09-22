@@ -82,15 +82,15 @@ Box の在庫アイテムでクラフトするためのコマンドです。
 
 `on` には `true` (省略形: `t`) が、`off` には `false` (省略形: `f`) が使えます。
 
-### `/box autostore <all/peritem>`
+### `/box autostore <all/item>`
 
 自動収納設定モードを切り替えます。
 
 「一括収納」(all) の場合、すべてのアイテムが収納されるようになります。
 
-「個別収納」(peritem) の場合、アイテム別の設定が適用されます。
+「個別収納」(item) の場合、アイテム別の設定が適用されます。
 
-### `/box autostore peritem <アイテム名> [on/off]`
+### `/box autostore item <アイテム名> [on/off]`
 
 指定したアイテムの自動収納設定を切り替えます。
 
