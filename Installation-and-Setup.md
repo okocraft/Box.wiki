@@ -48,7 +48,7 @@ storage:
   type: "mysql"
   mysql:
     table-prefix: "box_" # テーブル名の接頭辞
-    address: "localhost" # データーベースのホスト
+    address: "localhost" # データベースのホスト
     port: 3306 # データベースの接続ポート
     database-name: "box" # データベース名 (事前に作成する必要があります)
     username: "" # 接続するためのユーザー名
